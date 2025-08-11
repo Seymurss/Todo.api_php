@@ -1,0 +1,85 @@
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: #f0f4f8;
+        margin: 0; padding: 0;
+        display: flex;
+        height: 100vh;
+        justify-content: center;
+        align-items: center;
+        color: #333;
+    }
+    .container {
+        background: white;
+        padding: 40px 50px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        width: 360px;
+        text-align: center;
+    }
+    h2 {
+        margin-bottom: 20px;
+    }
+    form {
+        display: none;
+        flex-direction: column;
+        text-align: left;
+    }
+    form.active {
+        display: flex;
+    }
+    label {
+        font-weight: 600;
+        margin-bottom: 6px;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="password"] {
+        padding: 10px 15px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 1rem;
+        outline: none;
+        transition: border-color 0.3s ease;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    input[type="password"]:focus {
+        border-color: #2563eb;
+    }
+    button {
+        background: #2563eb;
+        color: white;
+        border: none;
+        padding: 12px;
+        border-radius: 6px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 0.3s ease;
+        width: 100%;
+    }
+    button:hover {
+        background: #1e40af;
+    }
+    .toggle-text {
+        margin-top: 15px;
+        font-size: 0.9rem;
+        text-align: center;
+    }
+    .toggle-text span {
+        color: #2563eb;
+        cursor: pointer;
+        font-weight: 600;
+        text-decoration: underline;
+    }
+    .error {
+        background: #f87171;
+        color: white;
+        padding: 8px 12px;
+        border-radius: 6px;
+        margin-bottom: 10px;
+        font-size: 0.9rem;
+    }
